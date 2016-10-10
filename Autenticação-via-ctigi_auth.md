@@ -180,3 +180,14 @@ Verifique se voce possui o arquivo **config/application.yml**, caso nao tenha, u
 cp config/application.yml.example config/application.yml
 ```
 O application.yml possui diversas variáveis que são utilizadas pela app.
+
+coloque:
+```
+ctigi_auth_app_id: Id da Aplicação
+ctigi_auth_app_secret: Segredo (Secret)
+```
+ou seja, seguindo o exemplo acima:
+```
+ctigi_auth_app_id: 86bfe201c8f5a3ad1232bc1f5087b734945ad9c3282ea781aac8eceae3a07077
+ctigi_auth_app_secret: a80b9ad1c65fd3758bafe3090059f6907a37fa1c46803f239f2fe910267ae791
+```
