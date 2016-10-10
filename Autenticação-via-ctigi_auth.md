@@ -28,5 +28,5 @@ rails g migration create_user
 
 ```
 rake db:migrate
-
+```
 ## Criação de Métodos de controllers para users
