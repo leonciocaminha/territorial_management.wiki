@@ -5,7 +5,7 @@ CTIGI AUTH eh a plataforma criada por nós onde todos os sistemas utilizam uma b
 O modelo User utiliza referências advindas da autenticação através do ctigi_auth e do human_resources. Crie uma migration e adicione esses atributos:
 
 ```ruby
-rails g migration create_user
+rails g model user
 ```
 
 ```ruby
@@ -25,6 +25,25 @@ rails g migration create_user
   end
 ```
 
+Após Migration, adicionar ao modelo user:
+
+**app/models/user.rb**
+
+```ruby
+devise :omniauthable
+
+def self.find_or_create_for_ctigi_auth_oauth(oauth_data)
+  user = where(ctigi_auth_uid: oauth_data.uid).first_or_initialize
+  user.first_name = oauth_data.info.first_name
+  last_name = oauth_data.info.last_name
+  user.email = oauth_data.info.email
+  user.ctigi_auth_access_token = oauth_data.credentials.token
+  user.avatar_url = oauth_data.info.avatar_full_path
+  user.save
+
+  return user
+end
+```
 
 ```
 rake db:migrate
