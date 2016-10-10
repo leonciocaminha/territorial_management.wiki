@@ -191,3 +191,15 @@ ou seja, seguindo o exemplo acima:
 ctigi_auth_app_id: 86bfe201c8f5a3ad1232bc1f5087b734945ad9c3282ea781aac8eceae3a07077
 ctigi_auth_app_secret: a80b9ad1c65fd3758bafe3090059f6907a37fa1c46803f239f2fe910267ae791
 ```
+
+em **app/controllers/application_controller.rb**
+
+```ruby
+  include Pundit
+
+  rescue_from Pundit::NotAuthorizedError, with: :permission_denied
+  after_action :verify_authorized, :except => :index, unless: :devise_controller?
+  after_action :verify_policy_scoped, :only => :index
+
+  protect_from_forgery with: :exception
+```
