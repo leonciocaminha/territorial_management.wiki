@@ -7,6 +7,10 @@ gem 'devise', git: 'https://github.com/plataformatec/devise.git'
 gem 'omniauth-oauth2', '~> 1.3.1'
 ```
 
+```
+bundle install
+```
+
 ## Criação do Modelo User
 
 O modelo User utiliza referências advindas da autenticação através do ctigi_auth e do human_resources. Crie uma migration e adicione esses atributos:
@@ -97,7 +101,12 @@ class Users::SessionsController < Devise::SessionsController
 end
 ```
 
+Crie um arquivo em
+
 no terminal digite:
 ```
 rails generate devise:install
 ```
+
+**lib/omni_auth/strategies/<NOME_DA_APP>_auth.rb**
+
