@@ -108,5 +108,5 @@ no terminal digite:
 rails generate devise:install
 ```
 
-**lib/omni_auth/strategies/<NOME_DA_APP>_auth.rb**
+**lib/omni_auth/strategies/NOME_DA_APP_auth.rb**
 
