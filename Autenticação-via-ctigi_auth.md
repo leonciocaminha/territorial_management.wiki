@@ -193,6 +193,11 @@ ctigi_auth_app_id: 86bfe201c8f5a3ad1232bc1f5087b734945ad9c3282ea781aac8eceae3a07
 ctigi_auth_app_secret: a80b9ad1c65fd3758bafe3090059f6907a37fa1c46803f239f2fe910267ae791
 ```
 
+No Terminal digite:
+```
+rails g pundit:install
+```
+
 em **app/controllers/application_controller.rb**
 
 ```ruby
