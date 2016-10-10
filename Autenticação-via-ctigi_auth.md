@@ -16,4 +16,5 @@ O modelo User utiliza referências advindas da autenticação através do ctigi_
       t.timestamps null: false
       t.timestamps
     end
-    add_index :users, :email, unique: true```
+    add_index :users, :email, unique: true
+```
