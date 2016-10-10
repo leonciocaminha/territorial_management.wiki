@@ -150,3 +150,16 @@ no terminal digite:
 ```
 rails generate devise:install
 ```
+
+abra o arquivo **config/initializers/devise.rb** e ache o trecho do código referente ao omniauth:
+**FIQUE ATENTO**, substitua nome_da_app no trecho abaixo pelo nome da sua app
+
+Veja que a referência do omniauth em strategy_class é a mesma que criamos acima
+```ruby
+  # ==> OmniAuth
+  config.omniauth :ctigi_auth, Figaro.env.ctigi_auth_app_id, Figaro.env.ctigi_auth_app_secret,
+                   client_options: { site: Figaro.env.ctigi_auth_app_url },
+                   strategy_class: OmniAuth::Strategies::nome_da_appAuth,
+                   authorize_params: { layout: "login_cp" },
+                   setup: true
+```
