@@ -25,6 +25,10 @@ rails g model user
   end
 ```
 
+```
+rake db:migrate
+```
+
 Após Migration, adicionar ao modelo user:
 
 **app/models/user.rb**
@@ -45,9 +49,6 @@ def self.find_or_create_for_ctigi_auth_oauth(oauth_data)
 end
 ```
 
-```
-rake db:migrate
-```
 ## Criação de Métodos de controllers para users
 
 Métodos responsáveis pelo repasse da autenticação. Crie dois arquivos dentro de app/controllers/users:
