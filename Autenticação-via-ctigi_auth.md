@@ -96,3 +96,8 @@ class Users::SessionsController < Devise::SessionsController
   end
 end
 ```
+
+no terminal digite:
+```
+rails generate devise:install
+```
