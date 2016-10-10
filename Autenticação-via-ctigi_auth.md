@@ -3,7 +3,7 @@ CTIGI AUTH eh a plataforma criada por nós onde todos os sistemas utilizam uma b
 ## Criação do Modelo User
 
 O modelo User utiliza referências advindas da autenticação através do ctigi_auth e do human_resources. Crie uma migration e adicione esses atributos:
-
+```ruby
   def change
     create_table :users do |t|
       t.string :email, null: false, default: ""
@@ -16,4 +16,4 @@ O modelo User utiliza referências advindas da autenticação através do ctigi_
       t.timestamps null: false
       t.timestamps
     end
-    add_index :users, :email, unique: true
+    add_index :users, :email, unique: true```
