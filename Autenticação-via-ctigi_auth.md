@@ -165,6 +165,16 @@ Veja que a referência do omniauth em strategy_class é a mesma que criamos acim
                    setup: true
 ```
 
+gere as chaves da app no ctigi_auth. Guarde-as pois iremos colocá-las em nosso application.yml
+
+ex:
+```
+Id da Aplicação (Application Id):
+86bfe201c8f5a3ad1232bc1f5087b734945ad9c3282ea781aac8eceae3a07077
+
+Segredo (Secret):
+a80b9ad1c65fd3758bafe3090059f6907a37fa1c46803f239f2fe910267ae791
+```
 Verifique se voce possui o arquivo **config/application.yml**, caso nao tenha, utilize o comando 
 ```
 cp config/application.yml.example config/application.yml
