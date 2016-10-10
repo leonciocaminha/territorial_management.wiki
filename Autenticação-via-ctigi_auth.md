@@ -164,3 +164,6 @@ Veja que a referência do omniauth em strategy_class é a mesma que criamos acim
                    authorize_params: { layout: "login_cp" },
                    setup: true
 ```
+
+Verifique se voce possui o arquivo **config/application.yml**, caso nao tenha, utilize o comando **cp config/application.yml.example config/application.yml**.
+O application.yml possui diversas variáveis que são utilizadas pela app.
