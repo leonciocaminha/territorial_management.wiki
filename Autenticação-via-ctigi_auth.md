@@ -53,7 +53,7 @@ end
 
 Métodos responsáveis pelo repasse da autenticação. Crie dois arquivos dentro de app/controllers/users:
 
-**omniauth_callbacks_controller.rb**
+**app/controllers/users/omniauth_callbacks_controller.rb**
 
 ```ruby
 class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
@@ -77,7 +77,7 @@ class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
 end
 ```
 
-**sessions_controller.rb**
+**app/controllers/users/sessions_controller.rb**
 
 ```ruby
 class Users::SessionsController < Devise::SessionsController
