@@ -101,13 +101,6 @@ class Users::SessionsController < Devise::SessionsController
 end
 ```
 
-Crie um arquivo em
-
-no terminal digite:
-```
-rails generate devise:install
-```
-
 **FIQUE ATENTO**, substitua nome_da_app no trecho abaixo pelo nome da sua app
 
 **lib/omni_auth/strategies/nome_da_app_auth.rb**
@@ -152,4 +145,8 @@ module OmniAuth
   end
 end
 
+```
+no terminal digite:
+```
+rails generate devise:install
 ```
