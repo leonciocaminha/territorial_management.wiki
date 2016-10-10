@@ -1,5 +1,12 @@
 CTIGI AUTH eh a plataforma criada por nós onde todos os sistemas utilizam uma base única (human_resources) de usuários.
 
+Adicione ao seu Gemfile:
+
+```ruby
+gem 'devise', git: 'https://github.com/plataformatec/devise.git'
+gem 'omniauth-oauth2', '~> 1.3.1'
+```
+
 ## Criação do Modelo User
 
 O modelo User utiliza referências advindas da autenticação através do ctigi_auth e do human_resources. Crie uma migration e adicione esses atributos:
