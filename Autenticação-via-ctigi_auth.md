@@ -33,7 +33,7 @@ rake db:migrate
 
 Métodos responsáveis pelo repasse da autenticação. Crie dois arquivos dentro de app/controllers/users:
 
-omniauth_callbacks_controller.rb:
+**omniauth_callbacks_controller.rb**
 
 ```ruby
 class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
@@ -53,6 +53,19 @@ class Users::OmniauthCallbacksController < Devise::OmniauthCallbacksController
     rescue
       redirect_to root_path
     end
+  end
+end
+```
+
+**sessions_controller.rb**
+
+```ruby
+class Users::SessionsController < Devise::SessionsController
+  def destroy
+    super
+
+    flash.delete :notice
+    cookies.clear(domain: :all)
   end
 end
 ```
