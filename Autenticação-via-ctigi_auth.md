@@ -24,3 +24,7 @@ rails g migration create_user
     add_index :users, :email, unique: true
   end
 ```
+
+
+```
+rake db:migrate
