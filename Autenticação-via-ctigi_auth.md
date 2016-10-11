@@ -105,6 +105,12 @@ end
 
 **FIQUE ATENTO**, substitua nome_da_app no trecho abaixo pelo nome da sua app
 
+Adicione o diretorio lib para ser lido no up da aplicacao:
+
+vá em **config/application.rb** e adicione:
+```
+config.autoload_paths << Rails.root.join("lib")
+```
 **lib/omni_auth/strategies/nome_da_app_auth.rb**
 
 ```ruby
