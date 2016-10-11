@@ -202,7 +202,7 @@ ctigi_auth_app_secret: a80b9ad1c65fd3758bafe3090059f6907a37fa1c46803f239f2fe9102
 
 No Terminal digite:
 ```
-rails g pundit:install
+rails g pundit:install && rails g responders:install
 ```
 
 em **app/controllers/application_controller.rb**
