@@ -7,6 +7,7 @@ gem 'devise', git: 'https://github.com/plataformatec/devise.git'
 gem 'omniauth-oauth2', '~> 1.3.1'
 gem 'figaro'
 gem 'pundit'
+gem 'responders'
 ```
 
 ```
