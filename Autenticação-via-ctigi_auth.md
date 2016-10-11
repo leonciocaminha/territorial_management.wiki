@@ -216,3 +216,19 @@ em **app/controllers/application_controller.rb**
 
   protect_from_forgery with: :exception
 ```
+
+Edite config/routes.rb
+
+```ruby
+devise_for :users, controllers: { omniauth_callbacks: "users/omniauth_callbacks", sessions: 'users/sessions' }
+
+  devise_scope :user do
+    get "destroy", :to => "users/sessions#destroy", :as => :destroy_user_session
+  end
+
+  authenticated :user do
+    #Put the your controller and view root for app
+    root to: 'main#root', as: :authenticated_root
+  end
+  root to: redirect('/users/auth/ctigi_auth?provider=ctigi_auth')
+```
